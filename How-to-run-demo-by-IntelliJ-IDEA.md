@@ -6,12 +6,12 @@
 #### 2. Open directory in IntelliJ IDEA.
 
 Click File->Open.
+
 ![](images/1.open.png)
 
 #### 3. Configurate project.
 
-- Click setting button.
-
+- Click setting button.  
 	![](images/2.clicksetting.png)
 - Select project's SDK and output path.
 	![](images/3.setProject.png)
