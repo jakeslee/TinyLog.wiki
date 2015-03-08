@@ -11,6 +11,7 @@ Click File->Open.
 #### 3. Configurate project.
 
 - Click setting button.
+
 	![](images/2.clicksetting.png)
 - Select project's SDK and output path.
 	![](images/3.setProject.png)
