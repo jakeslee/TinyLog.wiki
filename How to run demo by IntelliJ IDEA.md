@@ -1,4 +1,3 @@
-# How to run demo by IntelliJ IDEA
 
 #### 1. Clone from Repo.
 ```
